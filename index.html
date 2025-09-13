@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>JokenPô</title>
+</head>
+
+<body>
+
+   
+
+  <div class="container">
+    <h1>Pedra, Papel e Tesoura ✊📄✂️</h1>
+
+    <!-- Placar -->
+    <div class="scoreboard">
+      <p class="your-score">Suas vitórias: <span id="wins">0</span></p>
+      <p class="machine-score">Derrotas: <span id="loss">0</span></p>
+      <p class="draw-score">Empates: <span id="draws">0</span></p>
+    </div>
+
+    <!-- Botões de jogada -->
+    <div class="buttons">
+      <button id="rock" onclick="PlayHuman2('Pedra')">✊</button>
+      <button id="paper" onclick="PlayHuman2('Papel')">📄</button>
+      <button id="scissors" onclick="PlayHuman2('Tesoura')">✂️</button>
+    </div>
+
+    <!-- Resultado da rodada -->
+    <div class="result">Escolha sua jogada!</div>
+  </div>
+
+  <!-- Som do clique -->
+  <audio id="clickSound" src="click.mp3"></audio>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
+
+
+
+
+
+
+
